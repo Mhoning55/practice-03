@@ -1,0 +1,6 @@
+โค้ดนี้เป็นหน้า Declare Major ที่เชื่อม Keycloak เพื่อตรวจสอบผู้ใช้ แล้วใช้ fetch โหลดข้อมูลแผนการเรียน, สถานะการประกาศแผน 
+และช่วงเวลาที่เปิดให้ทำรายการ จากนั้นควบคุมปุ่ม Declare/Change/Cancel ให้ออนไลน์ตามกฎและช่วงเวลา ฟังก์ชัน handleDeclare, 
+handleChange และ handleCancel จะส่ง fetch ไป POST/PUT/DELETE เพื่ออัปเดตข้อมูล และตรวจจับกรณีทำรายการนอกเวลา (403) 
+เพื่อแสดง dialog ส่วน loadMajors และ loadReservationPeriods ใช้ fetch ในการดึงข้อมูลมาแสดงบนหน้า 
+และทั้งหมดจะเริ่มทำงานหลัง 
+Keycloak login สำเร็จ.
